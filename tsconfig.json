@@ -1,0 +1,7 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    // Disable emits so running via ts-node does not write JS/d.ts next to sources.
+    "noEmit": true
+  }
+}

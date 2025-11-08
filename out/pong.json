@@ -1,0 +1,20 @@
+{
+  "items": [
+    {
+      "id": "item_0",
+      "type": "reasoning",
+      "text": "**Checking requirement compliance**"
+    },
+    {
+      "id": "item_1",
+      "type": "agent_message",
+      "text": "PONG"
+    }
+  ],
+  "finalResponse": "PONG",
+  "usage": {
+    "input_tokens": 7350,
+    "cached_input_tokens": 1024,
+    "output_tokens": 8
+  }
+}

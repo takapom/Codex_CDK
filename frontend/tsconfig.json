@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "strict": true,
+    "jsx": "react-jsx",
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "allowSyntheticDefaultImports": true,
+    "baseUrl": "./",
+    "paths": {
+      "@generated/App": ["../out/frontend/App"]
+    }
+  },
+  "include": ["src", "../out/frontend/App.tsx"],
+  "references": [
+    { "path": "../tsconfig.json" }
+  ]
+}

@@ -1,0 +1,1 @@
+{"version":3,"file":"bus.d.ts","sourceRoot":"","sources":["../../../src/lib/bus.ts"],"names":[],"mappings":"AACA,qBAAa,QAAQ;IACjB,OAAO,CAAC,KAAK,CAAe;IAC5B,OAAO,CAAC,OAAO,CAAuD;IACtE,MAAM,CAAC,EAAE,EAAE,MAAM;IAIX,GAAG,CAAC,OAAO,EAAE,MAAM,EAAE,MAAM,EAAE,MAAM;CAI5C"}

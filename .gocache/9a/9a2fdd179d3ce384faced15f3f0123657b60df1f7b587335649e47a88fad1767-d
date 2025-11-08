@@ -1,0 +1,10 @@
+=== RUN   TestHealthz
+--- PASS: TestHealthz (0.00s)
+=== RUN   TestTodoCRUDFlow
+--- PASS: TestTodoCRUDFlow (0.00s)
+=== RUN   TestToggleAllAndClearCompleted
+--- PASS: TestToggleAllAndClearCompleted (0.00s)
+=== RUN   TestTodoValidationAndErrors
+--- PASS: TestTodoValidationAndErrors (0.00s)
+PASS
+ok  	orkestretion/internal/httpapi	0.200s
